@@ -1,0 +1,283 @@
+
+/* ==============================
+   GLOBAL SETTINGS
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1a1a1a;
+}
+
+
+/* ==============================
+   HEADER
+============================== */
+
+.header {
+    background-color: #6a976c;
+    padding: 20px;
+    text-align: center;
+}
+
+.header h1 {
+    margin-top: 0;
+}
+
+.logo {
+    display: block;
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+    margin: 0 auto;
+}
+
+
+/* ==============================
+   NAVIGATION
+============================== */
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+}
+
+.navigation a {
+    color: #1a1a1a;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.navigation a:hover {
+    text-decoration: underline;
+}
+
+
+/* ==============================
+   MAIN CONTENT
+============================== */
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.image {
+    float: left;
+    width: 80px;
+    height: auto;
+    margin-right: 20px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+}
+
+.container h1 {
+    margin: 0 0 4px;
+}
+
+.container h2 {
+    margin: 0 0 12px;
+    font-weight: normal;
+    color: #555;
+}
+
+.container p {
+    line-height: 1.5;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+.footer {
+    background-color: #6a976c;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    width: 100%;
+}
+
+.footer-logo {
+    display: block;
+    width: 100%;
+    max-width: 160px;
+    height: auto;
+    margin: 15px auto;
+}
+
+.copyright {
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   SOCIAL MEDIA BUTTONS
+============================== */
+
+.social-footer-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.social-follow-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 100%;
+    max-width: 320px;
+    padding: 10px 20px;
+
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.social-follow-btn:hover {
+    transform: translateY(-2px);
+}
+
+.social-follow-btn i {
+    font-size: 18px;
+}
+
+
+/* Instagram */
+
+.instagram-btn {
+    background: linear-gradient(
+        45deg,
+        #f09433,
+        #e6683c,
+        #dc2743,
+        #cc2366,
+        #bc1888
+    );
+}
+
+.instagram-btn:hover {
+    box-shadow: 0 6px 20px rgba(220, 39, 67, 0.4);
+}
+
+
+/* Facebook */
+
+.facebook-btn {
+    background: linear-gradient(
+        45deg,
+        #0062e3,
+        #0078ff,
+        #00c6ff
+    );
+}
+
+.facebook-btn:hover {
+    box-shadow: 0 6px 20px rgba(24, 119, 242, 0.4);
+}
+
+
+/* TikTok */
+
+.tiktok-btn {
+    background-color: #010101;
+    border: 1px solid #222;
+    box-shadow:
+        -2px -2px 0 #25f4ee,
+        2px 2px 0 #fe2c55,
+        0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.tiktok-btn:hover {
+    background-color: #111111;
+    box-shadow:
+        -3px -3px 8px #25f4ee,
+        3px 3px 8px #fe2c55,
+        0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+
+/* Twitter / X */
+
+.twitter-btn {
+    background: linear-gradient(
+        45deg,
+        #1da1f2,
+        #0d95e8,
+        #0a7bc1
+    );
+}
+
+.twitter-btn:hover {
+    box-shadow: 0 6px 20px rgba(29, 161, 242, 0.4);
+}
+
+/* YouTube */
+
+.youtube-btn {
+    background: linear-gradient(45deg, #ff0000, #cc0000);
+}
+
+.youtube-btn:hover {
+    box-shadow: 0 6px 20px rgba(255, 0, 0, 0.4);
+}
+
+/* LinkedIn */
+
+.linkedin-btn {
+    background: linear-gradient(45deg, #0a66c2, #004182);
+}
+
+.linkedin-btn:hover {
+    box-shadow: 0 6px 20px rgba(10, 102, 194, 0.4);
+}
+
+/* Email */
+
+.email-btn {
+    background: linear-gradient(45deg, #57156B, #8e44ad);
+}
+
+.email-btn:hover {
+    box-shadow: 0 6px 20px rgba(87, 21, 107, 0.4);
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 600px) {
+
+    .navigation {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header {
+        padding: 15px;
+    }
+
+}
