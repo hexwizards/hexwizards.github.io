@@ -10,7 +10,7 @@
 - Members: School students
 - Coaches and mentors: Volunteer university students
 - Base/location: University of Crete, Heraklion, Crete, Greece
-- Website: https://hexwizardsteam-creator.github.io/
+- Website: https://hexwizards.github.io/
 
 ## Important clarification
 
@@ -27,8 +27,6 @@ Hex Wizards is **not a university student team**. Its members are school student
 
 ## Website pages
 
-- Greek home page: https://hexwizardsteam-creator.github.io/
-- English home page: https://hexwizardsteam-creator.github.io/en/
 
 ## Ελληνικά
 
