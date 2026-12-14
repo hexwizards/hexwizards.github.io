@@ -2,5 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://hexwizards.github.io/</loc>
-  </url>
+    <loc>https://hexwizards.github.io/mission</loc>
+    <loc>https://hexwizards.github.io/outreach</loc>
+    <loc>https://hexwizards.github.io/team</loc>  
+    <loc>https://hexwizards.github.io/</loc>
+    
 </urlset>

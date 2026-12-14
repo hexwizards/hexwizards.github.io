@@ -1,16 +1,14 @@
-
 <!DOCTYPE html>
 <html lang="el">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Hex Wizards</title>
+    <meta name="description" content="Προφίλ μέλους της ομάδας Hex Wizards.">
+    <script src="./script.js" defer></script>
 
     <link rel="stylesheet" href="./styles.css">
     <link rel="icon" href="./logos-images/favicon.ico" type="image/x-icon">
-    
-
 </head>
 
 <body>
@@ -38,21 +36,14 @@
     <main>
 
     <div class="container">
-        <img src="blured-face.svg" alt="Φωτογραφία μέλους" class="image">
-        <h1>Ονοματεπώνυμο</h1>
-        <h2>σε τι δούλεψε (π.χ.: Hardware)</h2>
-        <p>
-            Εδω καθε μέλος μπορεί να περιγράψει με λιγα λογια τον/την εαυτο του/της την εργασία που έχει κάνει, 
-            τις δεξιότητες που έχει αναπτύξει και οποιαδήποτε άλλη πληροφορία 
-            θέλει να μοιραστεί. Σιγουρα θα πρεπει να εχει απαντισει (σε λιγοτερο απο 100 λεξεις):
-            <ol>
-                <li>Για ποιο λόγο έκανες αίτηση;</li>
-                <li>Τι σου άρεσε περισσότερο και τι πιστεύεις πως αποκόμισες απο αυτη την εμπειρία;</li>
-                
-                <li>Αν το έκανες ξανά, τι θα έκανες διαφορετικά;</li>
-            </ol> 
-        </p>
+        <img id="member-img" src="./logos-images/blured-face.svg" alt="Φωτογραφία μέλους" class="image">
+        <h2 id="member-name">Ονοματεπώνυμο</h2>
+        <h3 id="member-role"></h3>
+        <p id="member-bio">Φόρτωση περιγραφής μέλους...</p>
     </div>
+
+        <script src="./script.js"></script>
+
     </main>
 
     <footer class="footer">
