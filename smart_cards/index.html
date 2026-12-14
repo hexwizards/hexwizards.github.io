@@ -4,50 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Προφίλ μέλους της ομάδας Hex Wizards.">
-    <script src="./script.js" defer></script>
+    <title>Μέλος Ομάδας - Hex Wizards</title>
 
-    <link rel="stylesheet" href="./styles.css">
-    <link rel="icon" href="./logos-images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" href="../logos-images/favicon.ico" type="image/x-icon">
+    
+    <meta name="description" content="Οι Hex Wizards (#33512) είναι μαθητική ομάδα ρομποτικής με έδρα το Πανεπιστήμιο Κρήτης στο Ηράκλειο. Οι μαθητές εκπαιδεύονται και καθοδηγούνται από εθελοντές φοιτητές-coaches.">
+    <meta name="author" content="Hex Wizards">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#57156B">
+
+    <link rel="canonical" href="https://hexwizards.github.io/">
+    <link rel="alternate" hreflang="el" href="https://hexwizards.github.io/">
 </head>
 
 <body>
 
     <header class="header">
-        <h1>Hex Wizards</h1>
-
-        <img
-            src="./logos-images/HEX_WIZARDS_LOGO.svg"
-            alt="Λογότυπο Hex Wizards"
-            class="logo"
-        >
-
-        <h2>Team Number: #33512</h2>
+        <!-- Διορθωμένο path σε ../logos-images/ -->
+        <img src="../logos-images/hex_wizards_logo_nobg.svg" alt="Λογότυπο της μαθητικής ομάδας ρομποτικής Hex Wizards" class="logo" style="width: 100px; height: auto; grid-row: span 2;">
+        <h1 style="color: #FFF200; text-align: center;">Hex Wizards</h1><span class="spacer"></span>
+        <h2 style="color: #555555; text-align: center;">Team Number: #33512</h2>
     </header>
 
-    <nav class="navigation" aria-label="Κύρια πλοήγηση">
-        <a href="./team">Η ομάδα μας</a>
-        <a href="./mission">Ο στόχος μας</a>
-        <a href="./outreach">Outreach</a>
-        <a href="./supporters">Ποιοι μας βοήθησαν</a>
-        <a href="./media-contact">Social media</a>
+    <nav class="navigation" aria-label="πλοήγηση">
+        <a href="../">Αρχική</a>
+        <a href="../mission">Ο στόχος μας</a>
+        <a href="../outreach">Εξωτερική προβολή</a>
+        <a href="../supporters">Ποιοι μας βοήθησαν</a>
+        <a href="../media-contact">Kοινωνικά δίκτυα</a>
     </nav>
 
     <main>
-
-    <div class="container">
-        <img id="member-img" src="./logos-images/blured-face.svg" alt="Φωτογραφία μέλους" class="image">
-        <h2 id="member-name">Ονοματεπώνυμο</h2>
-        <h3 id="member-role"></h3>
-        <p id="member-bio">Φόρτωση περιγραφής μέλους...</p>
-    </div>
-
-        <script src="./script.js"></script>
-
+        <div class="container">
+            <!-- Διορθωμένο path σε ../logos-images/ -->
+            <img id="member-img" src="../logos-images/blured-face.svg" alt="Φωτογραφία μέλους" class="image">
+            <h2 id="member-name">Ονοματεπώνυμο</h2>
+            <h3 id="member-role"></h3>
+            <p id="member-bio">Φόρτωση περιγραφής μέλους...</p>
+        </div>
     </main>
 
     <footer class="footer">
-
         <p>
             Η ομάδα εδρεύει στο
             <strong>Πανεπιστήμιο Κρήτης</strong>
@@ -55,8 +54,9 @@
             <strong>εθελοντές φοιτητές</strong>!
         </p>
 
+        <!-- Διορθωμένο path σε ../logos-images/ -->
         <img
-            src="./logos-images/EDUROBOTICS_LOGO.svg"
+            src="../logos-images/EDUROBOTICS_LOGO.svg"
             alt="Λογότυπο EduRobotics"
             class="footer-logo"
         >
@@ -64,8 +64,58 @@
         <p class="copyright">
             &copy; 2026 Hex Wizards. All rights reserved.
         </p>
-
     </footer>
+
+    <!-- Ενσωμάτωση του JavaScript κώδικα ακριβώς πριν κλείσει το body -->
+    <script>
+        const members = {
+            1: {
+                name: "Πανταζής Λουκάς Βουζαξάκης",
+                role: "Hardware & Site Development",
+                image: "../logos-images/menbers/member1.jpg", 
+                bio: "Ήθελα να δοκιμάσω τις γνώσεις μου στον κώδικα, αλλά και στην κατασκευή του ρομπότ. Απέκτησα εμπειρία στην επίλυση προβλημάτων υπό πίεση και έμαθα πολλά χρήσιμα (και μη, όπως: https://bigrat.monster). Την επόμενη φορά θα αφιέρωνα περισσότερο χρόνο στις δοκιμές."
+            },
+            2: { name: "Aντωνης Μαγκαφας", role: "", image: "../logos-images/menbers/member2.jpg", bio: "" },
+            3: { name: "", role: "", image: "", bio: "" },
+            4: { name: "", role: "", image: "", bio: "" },
+            5: { name: "", role: "", image: "", bio: "" },
+            6: { name: "", role: "", image: "", bio: "" },
+            7: { name: "", role: "", image: "", bio: "" },
+            8: { name: "", role: "", image: "", bio: "" },
+            9: { name: "", role: "", image: "", bio: "" },
+            10: { name: "", role: "", image: "", bio: "" }
+        };
+
+        const FALLBACK_IMAGE = "../logos-images/blured-face.svg";
+
+        const params = new URLSearchParams(window.location.search);
+        const memberId = params.get("id") || "1";
+        const member = Object.hasOwn(members, memberId) ? members[memberId] : null;
+
+        const imgEl = document.getElementById("member-img");
+        const nameEl = document.getElementById("member-name");
+        const roleEl = document.getElementById("member-role");
+        const bioEl = document.getElementById("member-bio");
+
+        if (member && member.name !== "") {
+            imgEl.onerror = () => {
+                imgEl.onerror = null;
+                imgEl.src = FALLBACK_IMAGE;
+            };
+            imgEl.src = member.image || FALLBACK_IMAGE;
+            imgEl.alt = "Φωτογραφία: " + member.name;
+            nameEl.textContent = member.name;
+            roleEl.textContent = member.role;
+            bioEl.textContent = member.bio;
+            document.title = member.name + " - Hex Wizards";
+        } else {
+            imgEl.src = FALLBACK_IMAGE;
+            nameEl.textContent = "Το μέλος δεν βρέθηκε";
+            roleEl.textContent = "";
+            bioEl.textContent = "Επιλέξτε ένα έγκυρο μέλος από τη σελίδα της ομάδας.";
+            document.title = "Το μέλος δεν βρέθηκε - Hex Wizards";
+        }
+    </script>
 
 </body>
 </html>
