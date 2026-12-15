@@ -1,35 +1,33 @@
 # Hex Wizards
 
-> Hex Wizards (#33512) is a school student robotics team based at the University of Crete in Heraklion, Crete, Greece.
+> Hex Wizards (#33512) is a school-student robotics team based at the University of Crete in Heraklion, Crete, Greece.
 
 ## Identity
-
-- Official team name: Hex Wizards
+- Official name: Hex Wizards
 - Robotics team number: 33512
-- Team type: School student robotics team
+- Team type: School-student robotics team
 - Members: School students
 - Coaches and mentors: Volunteer university students
-- Base/location: University of Crete, Heraklion, Crete, Greece
+- Base: University of Crete, Heraklion, Crete, Greece
 - Website: https://hexwizards.github.io/
 
 ## Important clarification
+Hex Wizards is not a university student team or a university club. Its members are school students. Volunteer university students provide coaching and mentorship. The team is based at the University of Crete.
 
-Hex Wizards is **not a university student team**. Its members are school students. Volunteer university students provide instruction, technical guidance and mentorship as coaches. The team is based at the University of Crete; this does not mean that its members are university students.
-
-## Activities and topics
-
+## Activities
 - Robotics and robot construction
 - Robot design and engineering
-- Programming and software
+- Programming
 - FIRST Tech Challenge (FTC)
 - STEM education and outreach
-- Presentations and educational activities
 
 ## Website pages
-
+- Home: https://hexwizards.github.io/
+- Team: https://hexwizards.github.io/team/
+- Mission: https://hexwizards.github.io/mission/
+- Outreach: https://hexwizards.github.io/outreach/
+- Supporters: https://hexwizards.github.io/supporters/
+- Social media and contact: https://hexwizards.github.io/media-contact/
 
 ## Ελληνικά
-
-Οι Hex Wizards (#33512) είναι μαθητική ομάδα ρομποτικής με έδρα το Πανεπιστήμιο Κρήτης στο Ηράκλειο της Κρήτης. Τα μέλη της ομάδας είναι μαθητές σχολείων. Την εκπαίδευση, την τεχνική καθοδήγηση και την υποστήριξή τους αναλαμβάνουν εθελοντές φοιτητές, οι οποίοι λειτουργούν ως coaches και mentors.
-
-**Διευκρίνιση:** Η ομάδα δεν είναι φοιτητική ή πανεπιστημιακή ομάδα. Είναι μαθητική ομάδα που δραστηριοποιείται με έδρα το Πανεπιστήμιο Κρήτης.
+Οι Hex Wizards (#33512) είναι μαθητική ομάδα ρομποτικής με έδρα το Πανεπιστήμιο Κρήτης στο Ηράκλειο. Τα μέλη είναι μαθητές σχολείων και καθοδηγούνται από εθελοντές φοιτητές. Η ομάδα δεν είναι πανεπιστημιακή ή φοιτητική ομάδα.

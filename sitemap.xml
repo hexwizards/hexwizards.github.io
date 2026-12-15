@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://hexwizards.github.io/</loc>
-    <loc>https://hexwizards.github.io/mission</loc>
-    <loc>https://hexwizards.github.io/outreach</loc>
-    <loc>https://hexwizards.github.io/team</loc>  
-    <loc>https://hexwizards.github.io/</loc>
-    
+  <url><loc>https://hexwizards.github.io/</loc></url>
+  <url><loc>https://hexwizards.github.io/team/</loc></url>
+  <url><loc>https://hexwizards.github.io/mission/</loc></url>
+  <url><loc>https://hexwizards.github.io/outreach/</loc></url>
+  <url><loc>https://hexwizards.github.io/supporters/</loc></url>
+  <url><loc>https://hexwizards.github.io/media-contact/</loc></url>
 </urlset>
