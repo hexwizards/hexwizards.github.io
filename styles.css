@@ -171,6 +171,10 @@ p {
     width: 100%;
 }
 
+.footer > p {
+   text-align: center;
+}
+
 .footer-logo {
     display: block;
     width: 100%;
